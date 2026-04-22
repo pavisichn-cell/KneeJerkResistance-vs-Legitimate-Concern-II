@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<title>KneeJerk Resistance versus Legitimate Concern – Part 2</title>
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FFFFFF;
+}
+
+.container {
+  width: 680px;
+  height: 600px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+h2 {
+  color: #08093E;
+  margin-bottom: 16px;
+}
+
+.accordion-item {
+  margin-bottom: 12px;
+}
+
+.accordion-button {
+  width: 100%;
+  background-color: #0A0c4F;
+  color: #FFFFFF;
+  border: none;
+  padding: 14px;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.accordion-button:focus {
+  outline: none;
+}
+
+.accordion-content {
+  display: none;
+  background-color: #FFFFFF;
+  padding: 14px;
+  margin-top: 6px;
+  border-left: 4px solid #08093E;
+  color: #161617;
+}
+
+.note {
+  color: #12195B;
+  font-size: 14px;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Holding the Line of Change with Accountability as Care</h2>
+  <p style="color:#161617;">These conversations support change by being clear, respectful and consistent. Accountability, when applied with care, reduces ambiguity and helps teams stay focused on what matters.</p>
+
+  <div class="accordion-item">
+    <button class="accordion-button" onclick="toggleAccordion(1)">
+      Name the behaviour and its impact clearly and without judgment
+    </button>
+    <div class="accordion-content" id="content1">
+      Replace vague feedback with specific observations: “I’ve noticed that in meetings, you’ve been disengaging when we discuss this change. I want to acknowledge that this isn’t easy, but the pattern is affecting the team’s ability to move forward.”
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <button class="accordion-button" onclick="toggleAccordion(2)">
+      Separate the person from the expectation
+    </button>
+    <div class="accordion-content" id="content2">
+      Make it clear that it’s okay to have concerns, but not to express them in ways that undermine the group: “You don’t have to agree with every part of this. But I do need you to engage in a way that helps the team.”
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <button class="accordion-button" onclick="toggleAccordion(3)">
+      Follow through consistently
+    </button>
+    <div class="accordion-content" id="content3">
+      If the behaviour continues, escalate clarity: “If this continues, we’ll need to address it more formally.” Your team is always watching how you respond to moments like this. Your silence sends a signal just as clearly as your words.
+    </div>
+  </div>
+
+  <div class="note">
+    Accountability is not about control. It is about clarity, care and reinforcing shared responsibility during change.
+  </div>
+</div>
+
+<script>
+function toggleAccordion(id) {
+  var content = document.getElementById('content' + id);
+  if (content.style.display === 'block') {
+    content.style.display = 'none';
+  } else {
+    content.style.display = 'block';
+  }
+}
+</script>
+
+</body>
+</html>
